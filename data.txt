@@ -1,1 +1,2 @@
 This is the data file.
+Appending a new line to data.txt
